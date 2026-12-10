@@ -1,8 +1,8 @@
 :root {
   color-scheme:light;
   --paper:#faf5e7;
-  --pine:#203e35;
-  --rust:#ab3d20;
+  --pine:#214236;
+  --rust:#a34521;
   --rule:#d5cbbb;
   --purple:#32294d;
   --gold:#ffd37c;
@@ -61,12 +61,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible {
   border-bottom:1px solid var(--rule);
 }
 
-.brand,footer>span {
+.brand {
   font:900 1.78rem/.95 var(--serif);
   letter-spacing:-.065em;
-}
-
-.brand {
   display:inline-flex;
   align-items:center;
   text-decoration:none;
@@ -379,7 +376,7 @@ footer {
   padding-block:2.1rem;
 }
 
-footer>span {
+footer .brand {
   font-size:1.42rem;
 }
 
